@@ -11,6 +11,12 @@
         <a href="{{ route('Product.create') }}" class="btn btn-secondary">Add Product</a>
     </div>
 
+    @if(session('success'))
+        <div class="alert alert-success">
+            {{ session('success') }}
+        </div>
+    @endif
+
     <div class='container mt-5 text-center'>
         <table id='productTable' class='table table-borderd'>
             <thead>

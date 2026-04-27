@@ -15,13 +15,14 @@
       <div>
         @include('includes.header')
       
-      <main class="container mx-auto py-8">
+      <main class="container mx-auto my-8 py-8">
         @yield('content')
       </main>
       
         @include('includes.footer')
       </div>
       <script src="{{ asset('assets/js/jquery.min.js') }}"></script>
+      <script src="{{ asset('assets/js/jquery.validate.min.js') }}"></script>
     <script src="{{ asset('assets/js/bootstarp.min.js') }}"></script>
     <script>
         $.ajaxSetup({
