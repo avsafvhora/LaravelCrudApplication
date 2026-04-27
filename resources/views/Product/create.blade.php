@@ -9,13 +9,13 @@
         </div>
 
         <div class="card-body">
-            {{-- <form action="{{ route('Product.store') }}" method="POST" id="createForm"> --}}
-                {{ html()->form('post',route('Product.store'))->class('custom-form')->id('createForm')->open() }}
+            <form action="{{ route('Product.store') }}" method="POST" id="createForm">
+                @csrf
 
                 <!-- Name -->
                 <div class="mb-3">
                     <label class="form-label">Product Name</label>
-                    <input type="text" name="name" id="name" 
+                    <input type="text" name="name" id="name"
                         value="{{ old('name')}}" 
                         class="form-control @error('name') is-invalid @enderror">
 
@@ -86,8 +86,8 @@
                     <a href="{{ route('Product.index') }}" class="btn btn-secondary me-2">Back</a>
                     <button type="submit" class="btn btn-success">Create Product</button>
                 </div>
-            {{ html()->form()->close() }}
-            {{-- </form> --}}
+
+            </form>
         </div>
     </div>
 </div>
